@@ -1,3 +1,5 @@
+
+
 # Poker Hand Detector
 
 ## Introduction
@@ -25,7 +27,7 @@ Poker Hand Detector simplifies the understanding of poker hands for beginners wo
 4. **The file name with best.pt will be created on the local machine**
 5. **Download the best.pt file**
 6. **Make a new Poker-Hand-Detector.py file in any offline IDE.**
-7. **Upload this best.pt file and do the same coding as in Poker-Hand-Detector.py**
+7. **Upload this best.pt file as playingCards.pt and do the same coding as in Poker-Hand-Detector.py**
 8. **Make a new file PokerHandFunction.py for defining the roles of the Poker Hand**
 9. **Get this file in the Main file that is Poker-Hand-Detector.py**
 10. **Apply the roles file and .pt file to get results.**
@@ -58,8 +60,3 @@ Poker Hand Detector offers a valuable tool for beginners to enhance their unders
 ![image](https://github.com/whoisusmanali/Pocker_Hand_Detector_YOLOv8/assets/104086680/87572c14-2020-407f-9109-0ddf1e5f49aa)
 
 ![007134164_jpg rf aa5e36d250cc2cf6323201fb9b99068d](https://github.com/whoisusmanali/Pocker_Hand_Detector_YOLOv8/assets/104086680/846b8a8f-8a29-4e77-82af-8156a8dd0597)
-
-
-
-
-
